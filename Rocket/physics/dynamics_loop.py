@@ -21,8 +21,8 @@ from pyproj import Transformer
 
 import config_Rafa as cfg
 from RK4 import rk4_step
-from Earth_gravity import get_gravity, get_site_position
-from Earth_atmosphere import get_atmosphere_at_altitude
+from Rocket.environment.Earth_gravity import get_gravity, get_site_position
+from Rocket.environment.Earth_atmosphere import get_atmosphere_at_altitude
 from visualization import visualize_trajectory
 
 

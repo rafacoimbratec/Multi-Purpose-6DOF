@@ -15,7 +15,7 @@ site_longitude = -122.4194
 site_ground_height_m = 0.0   # Assumed ground height above WGS84
 initial_height_m = 0.0
 initial_velocity_enu = np.zeros(3)  # Initially stationary # [E, N, U], m/s
-initial_body_rates = np.array([0.0, 0.0, 0.0])  # No initial rotation # rad/s, body wrt ECEF roll-yaw-pitch (x,y,z)
+initial_body_rates = np.array([0.2, 0.1, 0.1])  # No initial rotation # rad/s, body wrt ECEF roll-yaw-pitch (x,y,z)
 
 
 # Optional scalar-first Body -> ECEF quaternion [w, x, y, z].
@@ -46,7 +46,7 @@ jet_damping_arm_m = 2.0  # e.g., l_e = x_cg - x_nozzle
 
 # Constant aerodynamic coefficients for the verification case
 CD = 0.3
-CL = 0.0
+CL = 0.5
 Cm = 0.0
 
 # Constant body-frame force applied through the centre of mass.
