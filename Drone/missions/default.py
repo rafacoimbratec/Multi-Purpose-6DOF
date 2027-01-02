@@ -21,7 +21,7 @@ auto_control = True
 manual_speed = np.zeros(4)  # rad/s when auto_control is False
 # World-frame target. Modes: stationary, constant_velocity, constant_acceleration,
 # circular, sinusoidal, trajectory. Motion starts at target_m except for CSV.
-target_mode = "constant_acceleration"
+target_mode = "constant_velocity"
 target_start_s = 0.
 target_velocity_m_s = np.array([5, 0., 0.])
 target_acceleration_m_s2 = np.array([1, 0., 0.])
@@ -29,5 +29,5 @@ target_radius_m = 1.  # XY circle starts on the +X side of its centre
 target_period_s = 8.
 target_amplitude_m = np.array([0., 1., 0.])
 target_csv = Path(__file__).with_name("target.csv")  # t,x,y,z in seconds and metres
-target_m = np.array([10., 4, 10.])
-target_yaw_rad = 0.3804818
+target_m = np.array([10., 20, 500.])
+target_yaw_rad = 0.0
